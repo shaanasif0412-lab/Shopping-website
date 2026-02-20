@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Limited Handmade Pottery Collection</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link rel="stylesheet" href="Shopping.css">
+</head>
+<body>
+
+<header>
+    <h1>Limited Handmade Pottery Collection</h1>
+    <p>Only 400 Exclusive Pieces Available</p>
+
+    <button class="cart-btn" onclick="toggleCart()">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </button>
+</header>
+
+<section class="products">
+
+    <div class="product">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSazoCv6Btqr6puls1YICO7oFuuqr1sbM9fbNzI-QTnBmGJIbpaPSUDLO6aPzwFA8VXsAfRZqVdQ-95S4n_jyheW2FLnM91LHqGiQGmcZzMTggnORDhxDM9&usqp=CAc" alt="Rustic Vase">
+        <h3>Rustic Clay Vase</h3>
+        <p>AED 45</p>
+        <button onclick="addToCart('Rustic Clay Vase', 45)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://madeit.com.au/cdn/shop/files/IMG_8203_jpeg_7ff52ff8-fc11-46be-9908-0e6afe28fde3_450x450_crop_center.jpg?v=1751709980" alt="Ceramic Bowl">
+        <h3>Handcrafted Bowl</h3>
+        <p>AED 35</p>
+        <button onclick="addToCart('Handcrafted Bowl', 35)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ3KcwWTuE1biNNsvdRLU4mavX8DE5EhslWbhedl5TN3Qj6xKL1CoxI8PcxGdvZOvAPtSy_2-wN2gbv626LjlWUYeCVQsb-pA" alt="Artisan Mug">
+        <h3>Artisan Coffee Mug</h3>
+        <p>AED 28</p>
+        <button onclick="addToCart('Artisan Coffee Mug', 28)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://foter.com/photos/421/doliya-polystone-decorative-plate-8.jpg?s=lbx" alt="Decor Plate">
+        <h3>Decorative Plate</h3>
+        <p>AED 40</p>
+        <button onclick="addToCart('Decorative Plate', 40)">Add to Cart</button>
+    </div>
+
+</section>
+
+<div class="overlay" id="overlay" onclick="toggleCart()"></div>
+
+<div class="cart" id="cart">
+    <span class="close-cart" onclick="toggleCart()">✖</span>
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <div class="cart-total">Total: $<span id="total">0</span></div>
+    <button class="checkout-btn" onclick="scrollToForm()">Request Order</button>
+</div>
+
+<section class="order-form" id="orderForm">
+    <h2>Request Your Order / Join Waitlist</h2>
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea placeholder="Notes (optional)"></textarea>
+        <button type="submit">Submit Request</button>
+    </form>
+</section>
+
+<script src="Shopping.js"></script>
+
+</body>
+</html>
